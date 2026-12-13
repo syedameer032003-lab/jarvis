@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT JARVIS — Windows 11 Native Desktop Distribution",
+  "description": "Native Python 3.11 + PySide6 personal AI assistant for Windows 11 with hybrid Ollama/Gemini intelligence, voice engine, SQLite memory, desktop control, and one-click PyInstaller EXE packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

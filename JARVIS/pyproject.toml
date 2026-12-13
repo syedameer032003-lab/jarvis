@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarvis-assistant"
+version = "1.0.0"
+description = "JARVIS (Just A Rather Very Intelligent System) — Native Windows 11 Hybrid AI Desktop Assistant"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+authors = [{ name = "PROJECT JARVIS Engineering" }]
+dependencies = [
+    "PySide6>=6.7.0",
+    "httpx>=0.27.0",
+    "google-genai>=1.0.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.1",
+    "keyring>=25.2.0",
+    "psutil>=5.9.8",
+    "numpy>=1.26.4",
+    "sounddevice>=0.4.7",
+    "faster-whisper>=1.0.3",
+    "pyttsx3>=2.90",
+    "mss>=9.0.1",
+    "Pillow>=10.3.0",
+    "pypdf>=4.2.0",
+    "beautifulsoup4>=4.12.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pyinstaller>=6.6.0",
+]
+neural-voice = [
+    "piper-tts>=1.2.0",
+    "onnxruntime>=1.18.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"

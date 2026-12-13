@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Build & Packaging
+build/
+dist/
+*.manifest
+*.log
+
+# Local Runtime Data & Secrets
+.env
+.env.local
+data/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
